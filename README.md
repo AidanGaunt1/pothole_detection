@@ -1,0 +1,1 @@
+This project is meant as an alternative for current road hazard detection systems, which mostly use image processing/machine learning. Our project allows for road data to be processed within milliseconds, allowing for quick responses from the suspension system and a reduced likelihood of damage to the vehicle.
